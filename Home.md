@@ -1,4 +1,4 @@
-# Introdicción
+# Introducción
 En esta documentación se desarrollará la documentación necesaria para las pruebas del primer ejercicio teórico.
 
 
