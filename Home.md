@@ -1,10 +1,10 @@
-## Introdicción
+# Introdicción
 En esta documentación se desarrollará la documentación necesaria para las pruebas del primer ejercicio teórico.
 
 
-## Enunciado
+# Enunciado
 
-### ET.02.00 Problema Segundo Trabajo Teórico
+## ET.02.00 Problema Segundo Trabajo Teórico
 
 En este ejercicio, se pide que, en parejas, realicéis el testing correspondiente a cada uno de los tres 
 problemas propuestos al final de este documento.
@@ -28,7 +28,7 @@ Para ello se pide:
 
 [9. Comentarios Apartados 4, 5 y 6](https://github.com/AgustinESI/ISOFT2-2022-ET.02/wiki/9.-Comentarios-Apartados-4,-5-y-6). Comente los resultados del número de los casos de pruebas conseguidos en los apartados 4, 5 y 6 ¿qué podría decirse algo de la cobertura alcanzada?
 
-### ET.02.01 Aspectos generales
+## ET.02.01 Aspectos generales
 
 En los siguientes problemas (todos de dificultad similar) se trata de desarrollar una aplicación con al 
 menos tres clases (la que tenga el main y otra que contenga al menos el método o los métodos que se
@@ -46,7 +46,7 @@ mayor nivel de generalidad posible, y sin caer en complicaciones excesivas, que 
 de los aspectos. No obstante, deben presentarse los ejercicios teóricos y de laboratorios por separado
 usando los mecanismos correspondientes y además solo una entrega por cada equipo en cada caso.
 
-### ET.02.03 Segundo Problema
+## ET.02.03 Segundo Problema
 
 Escriba y pruebe un método que, aceptando un objeto triángulo (atributos lados y ángulos),
 determine el tipo de triángulo que es. En caso de que se les pasen números negativos o letras 
