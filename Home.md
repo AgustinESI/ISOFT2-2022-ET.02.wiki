@@ -10,23 +10,23 @@ En este ejercicio, se pide que, en parejas, realicéis el testing correspondient
 problemas propuestos al final de este documento.
 Para ello se pide:
 
-[1. Código](https://github.com/AgustinESI/ISOFT2-2022-ET.02/wiki/1.-Código). Escribir, al menos el pseudocódigo correspondiente al método o a los métodos identificados.
+* [1. Código](https://github.com/AgustinESI/ISOFT2-2022-ET.02/wiki/1.-Código). Escribir, al menos el pseudocódigo correspondiente al método o a los métodos identificados.
 
-[2. Variables de Interés](https://github.com/AgustinESI/ISOFT2-2022-ET.02/wiki/2.-Variables-de-Interés). Identificar las variables que se deben tener en cuenta para probar el método de interés.
+* [2. Variables de Interés](https://github.com/AgustinESI/ISOFT2-2022-ET.02/wiki/2.-Variables-de-Interés). Identificar las variables que se deben tener en cuenta para probar el método de interés.
 
-[3. Valores de Prueba Variables](https://github.com/AgustinESI/ISOFT2-2022-ET.02/wiki/3.-Valores-de-Prueba---Variables). Identificar los valores de pruebas para cada una de las variables anteriores usando las tres técnicas vistas en teoría, especificando para cada una cual es la que ha sido usada.
+* [3. Valores de Prueba Variables](https://github.com/AgustinESI/ISOFT2-2022-ET.02/wiki/3.-Valores-de-Prueba---Variables). Identificar los valores de pruebas para cada una de las variables anteriores usando las tres técnicas vistas en teoría, especificando para cada una cual es la que ha sido usada.
 
-[4. Número Máximo de Casos de Prueba](https://github.com/AgustinESI/ISOFT2-2022-ET.02/wiki/4.-Número-Máximo-de-Casos-de-Prueba). Calcular el número máximo posible de casos de pruebas que se podrían generar a partir de los valores de pruebas (combinatoria).
+* [4. Número Máximo de Casos de Prueba](https://github.com/AgustinESI/ISOFT2-2022-ET.02/wiki/4.-Número-Máximo-de-Casos-de-Prueba). Calcular el número máximo posible de casos de pruebas que se podrían generar a partir de los valores de pruebas (combinatoria).
 
-[5. Conjunto de casos de prueba Each Use](https://github.com/AgustinESI/ISOFT2-2022-ET.02/wiki/5.-Conjunto-de-casos-de-prueba---Each-Use). Defina un conjunto de casos de pruebas para cumplir con each use (cada valor una vez)
+* [5. Conjunto de casos de prueba Each Use](https://github.com/AgustinESI/ISOFT2-2022-ET.02/wiki/5.-Conjunto-de-casos-de-prueba---Each-Use). Defina un conjunto de casos de pruebas para cumplir con each use (cada valor una vez)
 
-[6. Conjunto de casos de prueba PairWaise](https://github.com/AgustinESI/ISOFT2-2022-ET.02/wiki/6.-Conjunto-de-casos-de-prueba---PairWaise). Defina conjuntos de pruebas para alcanzar cobertura pairwaise usando el algoritmo explicado en clase. Se pueden comprobar los resultados con el programa PICT2
+* [6. Conjunto de casos de prueba PairWaise](https://github.com/AgustinESI/ISOFT2-2022-ET.02/wiki/6.-Conjunto-de-casos-de-prueba---PairWaise). Defina conjuntos de pruebas para alcanzar cobertura pairwaise usando el algoritmo explicado en clase. Se pueden comprobar los resultados con el programa PICT2
 
-[7. Conjunto de casos de prueba Cobertura de Decisiones](https://github.com/AgustinESI/ISOFT2-2022-ET.02/wiki/7.-Conjunto-de-casos-de-prueba---Cobertura-de-Decisiones). Para los trozos de código que incluyan decisiones, proponga conjunto de casos de prueba para alcanzar cobertura de decisiones
+* [7. Conjunto de casos de prueba Cobertura de Decisiones](https://github.com/AgustinESI/ISOFT2-2022-ET.02/wiki/7.-Conjunto-de-casos-de-prueba---Cobertura-de-Decisiones). Para los trozos de código que incluyan decisiones, proponga conjunto de casos de prueba para alcanzar cobertura de decisiones
 
-[8. Conjunto de casos de prueba Cobertura MC DC](https://github.com/AgustinESI/ISOFT2-2022-ET.02/wiki/8.-Conjunto-de-casos-de-prueba---Cobertura-MC-DC). Para los trozos de código que incluyan decisiones, proponga conjunto de casos de prueba para alcanzar cobertura MC/DC.
+* [8. Conjunto de casos de prueba Cobertura MC DC](https://github.com/AgustinESI/ISOFT2-2022-ET.02/wiki/8.-Conjunto-de-casos-de-prueba---Cobertura-MC-DC). Para los trozos de código que incluyan decisiones, proponga conjunto de casos de prueba para alcanzar cobertura MC/DC.
 
-[9. Comentarios Apartados 4, 5 y 6](https://github.com/AgustinESI/ISOFT2-2022-ET.02/wiki/9.-Comentarios-Apartados-4,-5-y-6). Comente los resultados del número de los casos de pruebas conseguidos en los apartados 4, 5 y 6 ¿qué podría decirse algo de la cobertura alcanzada?
+* [9. Comentarios Apartados 4, 5 y 6](https://github.com/AgustinESI/ISOFT2-2022-ET.02/wiki/9.-Comentarios-Apartados-4,-5-y-6). Comente los resultados del número de los casos de pruebas conseguidos en los apartados 4, 5 y 6 ¿qué podría decirse algo de la cobertura alcanzada?
 
 ## ET.02.01 Aspectos generales
 
