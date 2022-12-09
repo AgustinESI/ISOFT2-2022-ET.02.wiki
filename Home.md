@@ -32,26 +32,10 @@ Para ello se pide:
 
 ## ET.02.01 Aspectos generales
 
-En los siguientes problemas (todos de dificultad similar) se trata de desarrollar una aplicación con al 
-menos tres clases (la que tenga el main y otra que contenga al menos el método o los métodos que se
-pretenden probar) y una última que contenga las clases de prueba.
-La idea es hacer para el trabajo teórico los apartados que se piden y para las prácticas de laboratorio la 
-implementación de las pruebas obtenidas (apartados 5 a 8 con jUnit), creando los informes con Maven 
-más los plugins especificados en el enunciado de las prácticas (Jacoco y Surefire). El Software producido 
-tiene que subirse a repositorios en GitHub que se llamarán de la siguiente forma: ISO2-2022-GrupoTesting-Pn, donde Grupo será vuestro grupo de trabajo (p.ej., BC01, A02, …) y n será el problema elegido
-(1 a 3). Importante: cada pareja crea su propio repositorio. Los tres repositorios se enlazarán en la wiki 
-del proyecto principal y se les dará acceso a los profesores de prácticas.
-Como recomendación en general, en aquellos casos en lo que sea preciso puede considerarse que los 
-datos vienen encapsulados en las correspondientes clases (para facilitar la testabilidad y la 
-mantenibilidad) y que se disparan las excepciones correspondientes. Se recomienda que se asuma el 
-mayor nivel de generalidad posible, y sin caer en complicaciones excesivas, que se cubran la mayor parte 
-de los aspectos. No obstante, deben presentarse los ejercicios teóricos y de laboratorios por separado
-usando los mecanismos correspondientes y además solo una entrega por cada equipo en cada caso.
+En los siguientes problemas (todos de dificultad similar) se trata de desarrollar una aplicación con al menos tres clases (la que tenga el main y otra que contenga al menos el método o los métodos que se pretenden probar) y una última que contenga las clases de prueba. La idea es hacer para el trabajo teórico los apartados que se piden y para las prácticas de laboratorio la implementación de las pruebas obtenidas (apartados 5 a 8 con jUnit), creando los informes con Maven más los plugins especificados en el enunciado de las prácticas (Jacoco y Surefire). El Software producido tiene que subirse a repositorios en GitHub que se llamarán de la siguiente forma: ISO2-2022-GrupoTesting-Pn, donde Grupo será vuestro grupo de trabajo (p.ej., BC01, A02, …) y n será el problema elegido (1 a 3). Importante: cada pareja crea su propio repositorio. Los tres repositorios se enlazarán en la wiki del proyecto principal y se les dará acceso a los profesores de prácticas. Como recomendación en general, en aquellos casos en lo que sea preciso puede considerarse que los datos vienen encapsulados en las correspondientes clases (para facilitar la testabilidad y la mantenibilidad) y que se disparan las excepciones correspondientes. Se recomienda que se asuma el mayor nivel de generalidad posible, y sin caer en complicaciones excesivas, que se cubran la mayor parte de los aspectos. No obstante, deben presentarse los ejercicios teóricos y de laboratorios por separado usando los mecanismos correspondientes y además solo una entrega por cada equipo en cada caso.
 
 ## ET.02.03 Segundo Problema
 
-Escriba y pruebe un método que, aceptando un objeto triángulo (atributos lados y ángulos),
-determine el tipo de triángulo que es. En caso de que se les pasen números negativos o letras 
-se tiene que lanzar una excepción que indique esta situación.
+Escriba y pruebe un método que, aceptando un objeto triángulo (atributos lados y ángulos), determine el tipo de triángulo que es. En caso de que se les pasen números negativos o letras se tiene que lanzar una excepción que indique esta situación.
 
 ![image](https://user-images.githubusercontent.com/73068658/206498427-d9f34e2b-8663-479a-a8c8-8079a34d62f2.png)
