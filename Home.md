@@ -1,6 +1,8 @@
 # Introducción
 En esta documentación se desarrollará la documentación necesaria para las pruebas del **SEGUNDO** ejercicio teórico.
 
+Trabajo desarrollado por: `Agustín Sánchez Martín` y `Enrique Sánchez-Migallón Ochoa`
+
 
 # Enunciado
 
