@@ -13,12 +13,7 @@ Todos ellos siguen dos formatos:
 @Test(expected = NumerosValidosException.class)
 public void cdp1() {
 	Triangulo triangulo = new Triangulo();
-	triangulo.setLado1(0);
-	triangulo.setLado2(0);
-	triangulo.setLado3(0);
-	triangulo.setAngulo1(0);
-	triangulo.setAngulo2(0);
-	triangulo.setAngulo3(0);
+	...
 	trianguloController.tipoDeTriangulo(triangulo);
 }
 ```
@@ -28,12 +23,7 @@ public void cdp1() {
 @Test()
 public void cdp8() {
 	Triangulo triangulo = new Triangulo();
-	triangulo.setLado1(5);
-	triangulo.setLado2(7);
-	triangulo.setLado3(5);
-	triangulo.setAngulo1(60);
-	triangulo.setAngulo2(60);
-	triangulo.setAngulo3(60);
+	...
 	assertEquals(trianguloController.tipoDeTriangulo(triangulo), "Isosceles Acutangulo");
 }
 ```
