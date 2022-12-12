@@ -39,3 +39,7 @@ En los siguientes problemas (todos de dificultad similar) se trata de desarrolla
 Escriba y pruebe un método que, aceptando un objeto triángulo (atributos lados y ángulos), determine el tipo de triángulo que es. En caso de que se les pasen números negativos o letras se tiene que lanzar una excepción que indique esta situación.
 
 ![image](https://user-images.githubusercontent.com/73068658/206498427-d9f34e2b-8663-479a-a8c8-8079a34d62f2.png)
+
+## Documentación
+[ISOFT2-22-23-ET.02-C02.pdf](https://github.com/AgustinESI/ISOFT2-2022-ET.02/files/10210376/ISOFT2-22-23-ET.02-C02.pdf)
+
