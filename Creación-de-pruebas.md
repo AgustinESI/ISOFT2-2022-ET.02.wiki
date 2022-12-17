@@ -33,6 +33,8 @@ public void cdp8() {
 ```
 
 # Pruebas
-Los resultados de los tests y cobertura alcanzada se pueden comprobar en el siguiente [enlace](https://agustinesi.github.io/). La cobertura ha sido del `86%` en la clase `TrianguloController` que es donde se encuentra la lógica de negocio.
+Los resultados de los tests y cobertura alcanzada se pueden comprobar en los enlaces de la parte inferior. La cobertura ha sido del `86%` en la clase `TrianguloController` que es donde se encuentra la lógica de negocio.
 
-
+| **Pre-Mantenimiento**                     | **Post-Mantenimiento**                    |
+|-------------------------------------------|-------------------------------------------|
+| [Enlace 1](https://agustinesi.github.io/) | [Enlace 2](https://enriquesmo.github.io/) |
