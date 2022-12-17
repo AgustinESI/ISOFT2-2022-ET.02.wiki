@@ -1,4 +1,4 @@
-Tras la ejecución y respectiva comprobación obtenemos los siguientes cambios
+Tras la ejecución del comando `mvn site:site` obtenemos la siguiente [información](https://agustinesi.github.io/), partiendo de aqui generamos un informe de diagnóstico con los respectivos cambios.
 
 ## Mantenimiento correctivo.
 **Objetivo**: Localizar y eliminar defectos que potencialmente pueden causar fallos.
@@ -27,6 +27,6 @@ Tras la ejecución y respectiva comprobación obtenemos los siguientes cambios
 ## Mantenimiento adaptativo.
 **Objetivo**: Adaptarse a cambios en el entorno de trabajo
 
-| **ID** | **Plugin** | **Clase** | **Error**                                                                                                        | **Impacto** | **Prioridad** | **Asignación** | **Fecha inicio**                                             | **Fecha fin** | **Issue** |
-| ---------- | -------------- | ------------- | -------------------------------------------------------------------------------------------------------------------- | --------------- | ----------------- | ------------------ | ---------------------------------------------------------------- | ----------------- | ------------- |
-| 1          | Maven          | pom.xml       | Actualizar la versión de Junit por una [vulenrabilidad](https://nvd.nist.gov/vuln/detail/cve-2020-15250) existente | Agustín Sánchez | 18/12/2022        | 18/12/2022         | [#1](https://github.com/AgustinESI/ISOFT2-2022-ET.02/issues/7) |
+| **ID** | **Plugin** | **Clase** | **Error**                                                                                                        | **Impacto** | **Prioridad** | **Asignación** | **Fecha inicio** | **Fecha fin** | **Issue**                                                    |
+| ---------- | -------------- | ------------- | -------------------------------------------------------------------------------------------------------------------- | --------------- | ----------------- | ------------------ | -------------------- | ----------------- | ---------------------------------------------------------------- |
+| 1          | Maven          | pom.xml       | Actualizar la versión de Junit por una [vulenrabilidad](https://nvd.nist.gov/vuln/detail/cve-2020-15250) existente | Alto            | 4                 | Agustín Sánchez    | 18/12/2022           | 18/12/2022        | [#1](https://github.com/AgustinESI/ISOFT2-2022-ET.02/issues/7) |
