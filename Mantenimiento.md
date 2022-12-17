@@ -1,3 +1,4 @@
+# Informe de diagnóstico
 Tras la ejecución del comando `mvn site:site` obtenemos la siguiente [información](https://agustinesi.github.io/), partiendo de aqui generamos un informe de diagnóstico con los respectivos cambios.
 
 ## Mantenimiento correctivo.
@@ -30,3 +31,7 @@ Tras la ejecución del comando `mvn site:site` obtenemos la siguiente [informaci
 | **ID** | **Plugin** | **Clase** | **Error**                                                                                                        | **Impacto** | **Prioridad** | **Asignación** | **Fecha inicio** | **Fecha fin** | **Issue**                                                    |
 | ---------- | -------------- | ------------- | -------------------------------------------------------------------------------------------------------------------- | --------------- | ----------------- | ------------------ | -------------------- | ----------------- | ---------------------------------------------------------------- |
 | 1          | Maven          | pom.xml       | Actualizar la versión de Junit por una [vulenrabilidad](https://nvd.nist.gov/vuln/detail/cve-2020-15250) existente | Alto            | 4                 | Agustín Sánchez    | 18/12/2022           | 18/12/2022        | [#1](https://github.com/AgustinESI/ISOFT2-2022-ET.02/issues/7) |
+
+
+# Informe de ejecución
+Creada a rama [mantenimiento](https://github.com/AgustinESI/ISOFT2-2022-ET.02/tree/mantenimiento). No vemos la necesidad de crear subramas para la resolución de los diferentes cambios propuestos anteriormente, las issues han sido credas para cada uno de los problemas encontrados y asignadas a un desarrollador, ajustando a una fecha
