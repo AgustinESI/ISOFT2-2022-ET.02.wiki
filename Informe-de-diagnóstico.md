@@ -13,7 +13,7 @@ Mejorar o añadir funcionalidad debido a cambios en losrequisitos de un producto
 
 | **ID** | **Plugin** | **Clase**                                               | **Error**                                                                                       | **Impacto** | **Prioridad** | **Asignación** | **Fecha inicio** | **Fecha fin** | **Issue**                                                    |
 | ---------- | -------------- | ----------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------- | ----------------- | ------------------ | -------------------- | ----------------- | ---------------------------------------------------------------- |
-| 1          | \-             | ISOFT2\_2022\_ET.ISOFT2\_2022\_ET.model.TrianguloController | Remplazar la funcionalidad y añadirla a la clase Triangulo para mejorar la eficiencia y compresión. | Medio           | 4                 | Agustín Sánchez    | 18-12-2022           | 18-12-2022        | [#4](https://github.com/AgustinESI/ISOFT2-2022-ET.02/issues/4) |
+| 1          | \-             | ISOFT2\_2022\_ET.ISOFT2\_2022\_ET.model.TrianguloController | Remplazar la funcionalidad y añadirla a la clase Triangulo para mejorar la eficiencia y compresión. | Medio           | 4                 | Agustín Sánchez    | 18-12-2022           | 18-12-2022        | [#1](https://github.com/AgustinESI/ISOFT2-2022-ET.02/issues/4) |
 
 ## Mantenimiento preventivo.
 
