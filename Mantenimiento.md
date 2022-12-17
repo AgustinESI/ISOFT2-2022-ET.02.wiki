@@ -34,4 +34,9 @@ Tras la ejecución del comando `mvn site:site` obtenemos la siguiente [informaci
 
 
 # Informe de ejecución
-Creada a rama [mantenimiento](https://github.com/AgustinESI/ISOFT2-2022-ET.02/tree/mantenimiento). No vemos la necesidad de crear subramas para la resolución de los diferentes cambios propuestos anteriormente, las issues han sido credas para cada uno de los problemas encontrados y asignadas a un desarrollador, ajustando a una fecha
+Creada a rama [mantenimiento](https://github.com/AgustinESI/ISOFT2-2022-ET.02/tree/mantenimiento). No vemos la necesidad de crear subramas para la resolución de los diferentes cambios propuestos anteriormente, las issues han sido credas para cada uno de los problemas encontrados y asignadas a un desarrollador, ajustando a una fecha.
+Tras la realización de cambios se realiza un [Pull Request](https://github.com/AgustinESI/ISOFT2-2022-ET.02/pull/8). Se ejecuta otra vez el comando `mvn site:site` y se obtiene el siguiente [resultado](https://enriquesmo.github.io/).
+
+| **Pre-Mantenimiento**                     | **Post-Mantenimiento**                    |
+|-------------------------------------------|-------------------------------------------|
+| [Enlace 1](https://agustinesi.github.io/) | [Enlace 2](https://enriquesmo.github.io/) |
